@@ -7,8 +7,7 @@ ownership of, any of these projects.
 ================================================================
 yt-dlp
 ================================================================
-Version distributed with Slate v1.0.0: latest (resolved at install time from
-https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe)
+Version distributed with Slate v1.0.6: 2026.12.12 (bundled in resources/engines; also updatable from Settings)
 Project: https://github.com/yt-dlp/yt-dlp
 License: The Unlicense (public domain)
 Role: Media retrieval (invoked as a standalone executable)
@@ -23,7 +22,7 @@ The full Unlicense text is available at https://unlicense.org
 ================================================================
 FFmpeg
 ================================================================
-Version distributed with Slate v1.0.0: N-129000-g64f6bcffaf-20261117 (BtbN LGPL build)
+Version distributed with Slate v1.0.6: N-129000-g64f6bcffaf-20261117 (BtbN LGPL build)
 Project: https://ffmpeg.org/
 License: LGPL v2.1 or later (this build is configured without GPL components)
 Legal: https://ffmpeg.org/legal.html
