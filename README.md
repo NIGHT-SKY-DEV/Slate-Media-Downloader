@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <img alt="Release" src="https://img.shields.io/badge/release-v1.0.6-2563eb" />
+  <img alt="Release" src="https://img.shields.io/badge/release-v1.0.7-2563eb" />
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0ea5e9" />
   <img alt="Price" src="https://img.shields.io/badge/price-Free-16a34a" />
   <img alt="License" src="https://img.shields.io/badge/license-AFUL--1.0-f59e0b" />
 </p>
 
-Slate is an independent Windows media transfer application designed to provide a focused and straightforward workspace for media retrieval and processing.
+Slate is an all-in-one video downloader — an independent Windows media transfer application supporting 1000+ websites, including YouTube, Instagram, TikTok, Facebook, and Disney+, designed to provide a focused and straightforward workspace for media retrieval and processing.
 
 Developed by **Arintail Media Productions**, with **Ocean Turtle Studios**.
 
